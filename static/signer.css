@@ -72,13 +72,6 @@ form button:hover{
     color: purple;
 }
 
-form a:visited{
-    color: blue;
-}
-form a:hover{
-    color: darkblue;
-}
-
 .aligner{
 display: flex;
 font-size: 20px;
